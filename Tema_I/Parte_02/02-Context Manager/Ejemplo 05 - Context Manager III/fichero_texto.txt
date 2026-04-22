@@ -1,0 +1,34 @@
+PostgreSQL es un gestor de bases de datos orientadas a objetos (SGBDOO o ORDBMS en
+sus siglas en inglés) muy conocido y usado en entornos de software libre porque cumple
+los estándares SQL92 y SQL99, y también por el conjunto de funcionalidades avanzadas
+que soporta, lo que lo sitúa al mismo o a un mejor nivel que muchos SGBD comerciales.
+
+El origen de PostgreSQL se sitúa en el gestor de bases de datos POSTGRES desarrollado
+en la Universidad de Berkeley y que se abandonó en favor de PostgreSQL a partir de 1994.
+Ya entonces, contaba con prestaciones que lo hacían único en el mercado y que otros
+gestores de bases de datos comerciales han ido añadiendo durante este tiempo.
+
+PostgreSQL se distribuye bajo licencia BSD, lo que permite su uso, redistribución,
+modificación con la única restricción de mantener el copyright del software a sus
+autores, en concreto el PostgreSQL Global Development Group y la Universidad de
+California.
+
+PostgreSQL puede funcionar en múltiples plataformas (en general, en todas las modernas
+basadas en Unix) y, a partir de la próxima versión 8.0 (actualmente en su segunda beta),
+también en Windows de forma nativa. Para las versiones anteriores existen versiones
+binarias para este sistema operativo, pero no tienen respaldo oficial.
+
+Para el seguimiento de los ejemplos y la realización de las actividades, es imprescindible
+disponer de los datos de acceso del usuario administrador del gestor de bases de datos.
+Aunque en algunos de ellos los privilegios necesarios serán menores, para los capítulos
+que tratan la administración del SGBDOO será imprescindible disponer de las credenciales
+de administrador.
+
+Las sentencias o comandos escritos por el usuario estarán en fuente monoespaciada, y las
+palabras que tienen un significado especial en PostgreSQL estarán en negrita. Es importante
+hacer notar que estas últimas no siempre son palabras reservadas, sino comandos o sentencias
+ de psql (el cliente interactivo de PostgreSQL).
+
+La versión de PostgreSQL que se ha utilizado durante la redacción de este material, y en los
+ejemplos, es la 7.4, la última versión estable en ese momento, aunque no habrá ningún
+problema en ejecutarlos en versiones anteriores, hasta la 7.0.
