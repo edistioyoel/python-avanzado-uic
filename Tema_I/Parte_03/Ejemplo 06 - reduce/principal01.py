@@ -9,39 +9,23 @@
 # Última revision: 24/04/2026
 # =====================================================================================================================
 
-n = 0
+import timeit
+from functools import partial
+
+
+from functools import reduce
 
 # Programa principal
 
 if __name__ == '__main__':
 
-    print("Ejemplo # 1 - Uso de la funcion locals()...\n")
+    print("Ejemplo # 1 - Uso de la funcion partial...")
     print()
 
-    # Valores para los que se quiere calcular el factorial con ambas funciones
-    numeros = [1, 15, 5, 20, 0]
+    lista = [1, 2, 3, 4]
 
-    try:
-        print("Contenido de dir()")
+    resultado = reduce(lambda x, y: x * y, lista)
 
-        # Llamando a la función dir() y haciendo una copia
-        # para ver que tiene en este momento
-        dir_ = dir()
-
-        # No se puede iterar directamente sobre dir porque
-        # la instruccion for lo cambia, y se produce un error
-        # consecuencia de la modificacion del diccionario
-
-        # Iterando
-        for v in dir_:
-            # Mostrando lel valor
-            print(f"{v}")
-
-        print()
-
-    except Exception as e:
-        print('Error:', e)
-    finally:
-        pass
+    print(resultado)
 
 # El fin...

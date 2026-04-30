@@ -34,7 +34,7 @@ n = 0
 
 if __name__ == '__main__':
 
-    print("Ejemplo # 1 - Uso de la funcion locals()...\n")
+    print("Ejemplo # 2.0 - Uso de la funcion locals()...\n")
     print()
 
     # Valores para los que se quiere calcular el factorial con ambas funciones
